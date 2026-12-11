@@ -5,6 +5,7 @@ All posts are copyright Ryan White. Feel free to look at anything else and use m
 
 ---
 ## Setup
+using zsh (fish shell doesn't seem to work) on a mac, I can do:
 
 1. Install `ruby-install` (if not already installed):
    ```bash
